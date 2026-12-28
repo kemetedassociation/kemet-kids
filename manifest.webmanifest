@@ -1,0 +1,35 @@
+{
+  "name": "Kemet Kids, grandir avec fierté",
+  "short_name": "Kemet Kids",
+  "description": "Colorie, écoute et découvre les grandes figures de l'histoire africaine.",
+  "lang": "fr",
+  "start_url": "/kemet-kids/",
+  "scope": "/kemet-kids/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f0e6",
+  "theme_color": "#f6f0e6",
+  "categories": [
+    "education",
+    "kids",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/kemet-kids/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/kemet-kids/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/kemet-kids/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
